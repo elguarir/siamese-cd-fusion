@@ -1,6 +1,6 @@
 # Does attention-based fusion make Siamese change detection more robust to new datasets and misaligned images?
 
-Code and results of the article by Mohamed El Guarir, Abdelmoughit Mouradi and Khalid Laghribi
+Code and results of the article by Mohamed EL GUARIR, Abdelmoughit Mouradi and Khalid Laghribi
 (Group 18, module *Tendance et Evolution IT*, ENSIASD, Université Ibn Zohr).
 
 We train one Siamese network on LEVIR-CD and change **only the block that combines the two dates**. Each version is trained
