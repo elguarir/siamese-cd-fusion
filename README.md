@@ -46,10 +46,12 @@ pip install -r requirements.txt
 python -m cdfusion.aggregate results/main                                       # tables of the main study
 python -m cdfusion.decide results/main/summary.json                             # decision rule
 python -m cdfusion.aggregate results/main results/followup --out results/all    # with the follow-up block
+python -m cdfusion.report                                                       # thresholds, false alarms, cost
 python -m cdfusion.figures --out figures
 ```
 
-The figure with the example maps also needs the original image patches, which we do not redistribute. It is skipped when they
+The figure with the example maps also needs the original image patches. We only show four of them in the figure and do not
+redistribute the datasets. It is skipped when they
 are missing. `cdfusion/analyze.py` gives the names of the patches.
 
 ## Train again
@@ -92,6 +94,7 @@ cdfusion/prepare.py     cuts the original datasets into patches
 cdfusion/aggregate.py   mean and standard deviation tables, paired differences
 cdfusion/decide.py      the decision rule
 cdfusion/analyze.py     extra analyses on the trained models (identical pairs, thresholds, speed, examples)
+cdfusion/report.py      prints the other numbers of the article
 cdfusion/figures.py     figures of the article
 results/                one JSON file per run, tables, extra analyses
 figures/                figures of the article
