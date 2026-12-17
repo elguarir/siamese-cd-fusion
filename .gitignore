@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+data/
+runs/
+*.pt
+*.tar
+*.zip
+.ipynb_checkpoints/
+# original LEVIR-CD / WHU-CD patches: not redistributed
+results/analysis/examples/*/A__*
+results/analysis/examples/*/B__*
+results/analysis/examples/*/label__*
+figures/*.pdf
